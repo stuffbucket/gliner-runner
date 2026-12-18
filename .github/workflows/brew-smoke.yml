@@ -76,7 +76,7 @@ jobs:
           echo "FORMULA=$formula" >> "$GITHUB_ENV"
           echo "EXPECTED_VERSION=$version" >> "$GITHUB_ENV"
       - name: Set up Homebrew
-        uses: Homebrew/actions/setup-homebrew@d482da0e602890d3160aade42e72c8556103bf04 # 2026.10.26.1
+        uses: Homebrew/actions/setup-homebrew@9938643fc0d849caeb9950072e7d54294e160eb2 # 2026.12.14.1
       - name: Tap stuffbucket/tap and wait for the expected version
         env:
           HOMEBREW_NO_ANALYTICS: "1"
