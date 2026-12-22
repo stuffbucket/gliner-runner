@@ -46,7 +46,7 @@ benchmark = [
 onnx-export = [
   "gliner2[local]==2.1.0",
   "torch==2.14.0",
-  "transformers==5.19.0",
+  "transformers==5.25.0",
   "onnx==1.23.2",
   "onnxruntime==1.31.0",
   "onnxscript==0.7.2",
